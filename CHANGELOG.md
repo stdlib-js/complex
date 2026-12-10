@@ -34,6 +34,7 @@
 
 <details>
 
+-   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
 -   [`9817cfc`](https://github.com/stdlib-js/stdlib/commit/9817cfc7396798dbdc899fc7f4e967d13a685e32) - **docs:** update example [(#17285)](https://github.com/stdlib-js/stdlib/pull/17285) _(by stdlib-bot)_
 -   [`906c443`](https://github.com/stdlib-js/stdlib/commit/906c443c64e86464e669b0775314ce68217ce680) - **docs:** improve doctests for complex number instances in `complex/float64/parse` [(#17250)](https://github.com/stdlib-js/stdlib/pull/17250) _(by naman goyal, Athan Reines)_
 -   [`b9aef60`](https://github.com/stdlib-js/stdlib/commit/b9aef606ef1291245eebca2389586e29704437f0) - **refactor:** use `constants/float32/nan` in `complex/float32/base/div` [(#16856)](https://github.com/stdlib-js/stdlib/pull/16856) _(by Kartik)_
