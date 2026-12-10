@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-09)
+## Unreleased (2026-12-10)
 
 <section class="features">
 
@@ -34,6 +34,7 @@
 
 <details>
 
+-   [`9817cfc`](https://github.com/stdlib-js/stdlib/commit/9817cfc7396798dbdc899fc7f4e967d13a685e32) - **docs:** update example [(#17285)](https://github.com/stdlib-js/stdlib/pull/17285) _(by stdlib-bot)_
 -   [`906c443`](https://github.com/stdlib-js/stdlib/commit/906c443c64e86464e669b0775314ce68217ce680) - **docs:** improve doctests for complex number instances in `complex/float64/parse` [(#17250)](https://github.com/stdlib-js/stdlib/pull/17250) _(by naman goyal, Athan Reines)_
 -   [`b9aef60`](https://github.com/stdlib-js/stdlib/commit/b9aef606ef1291245eebca2389586e29704437f0) - **refactor:** use `constants/float32/nan` in `complex/float32/base/div` [(#16856)](https://github.com/stdlib-js/stdlib/pull/16856) _(by Kartik)_
 -   [`68c982b`](https://github.com/stdlib-js/stdlib/commit/68c982be02c67e433c615ec17646c3f2eba0b5cc) - **docs:** improve doctests for complex number instances in `complex/float64/parse` [(#16554)](https://github.com/stdlib-js/stdlib/pull/16554) _(by Mustansir-06)_
