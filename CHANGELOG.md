@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-12)
+## Unreleased (2026-12-15)
 
 <section class="features">
 
@@ -34,6 +34,7 @@
 
 <details>
 
+-   [`9f0cc48`](https://github.com/stdlib-js/stdlib/commit/9f0cc481a9593402f725b341890435566eb0d98d) - **docs:** improve doctests for complex number instances in `complex/float32/base/add` [(#17515)](https://github.com/stdlib-js/stdlib/pull/17515) _(by Deepak Meena)_
 -   [`21b2ffc`](https://github.com/stdlib-js/stdlib/commit/21b2ffc5b5f26f9c98918bd6d870501a5f87f44b) - **docs:** improve doctests for complex number instances in `complex/float32/base/scale` [(#17415)](https://github.com/stdlib-js/stdlib/pull/17415) _(by Aniket Rana)_
 -   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
 -   [`9817cfc`](https://github.com/stdlib-js/stdlib/commit/9817cfc7396798dbdc899fc7f4e967d13a685e32) - **docs:** update example [(#17285)](https://github.com/stdlib-js/stdlib/pull/17285) _(by stdlib-bot)_
@@ -68,11 +69,12 @@
 
 ### Contributors
 
-A total of 10 people contributed to this release. Thank you to the following contributors:
+A total of 11 people contributed to this release. Thank you to the following contributors:
 
 -   Abdul Kaium
 -   Aniket Rana
 -   Athan Reines
+-   Deepak Meena
 -   Karan Anand
 -   Kartik
 -   Mustansir-06
